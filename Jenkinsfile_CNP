@@ -1,0 +1,13 @@
+pipeline {
+  agent { label 'ubuntu' }
+
+  stages {
+    stage('Show source') {
+      steps {
+        script {
+          sh 'echo HMCTS'
+        }
+      }
+    }
+  }
+}
