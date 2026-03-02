@@ -5,7 +5,7 @@ pipeline {
     stage('Show source') {
       steps {
         script {
-          sh 'echo HMCTS'
+          sh 'echo Personal'
         }
       }
     }
